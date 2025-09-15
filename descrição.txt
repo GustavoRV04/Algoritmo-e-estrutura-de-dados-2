@@ -1,0 +1,11 @@
+1. Insertion Sort em Lista Encadeada
+Explicação do Algoritmo
+O Insertion Sort funciona construindo uma lista ordenada um elemento por vez, inserindo cada novo elemento na posição correta em relação aos elementos já ordenados.
+
+2. Merge Sort em Lista Encadeada
+Explicação do Algoritmo
+O Merge Sort é um algoritmo de divisão e conquista que divide a lista em duas metades, ordena cada metade recursivamente e depois combina as duas metades ordenadas.
+
+3. Quick Sort em Lista Encadeada
+Explicação do Algoritmo
+O Quick Sort é outro algoritmo de divisão e conquista que escolhe um pivô, particiona a lista em elementos menores e maiores que o pivô, e ordena recursivamente as partições.
